@@ -2,9 +2,9 @@ class Song:
     count = 0
     genres = []
     artists = []
-    artist_count = 0
-    genre_count = 0
-    
+    artist_count = {}
+    genre_count = {}
+
     def __init__(self,name,artist,genre):
         self.name = name
         self.artist = artist
